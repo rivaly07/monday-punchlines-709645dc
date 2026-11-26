@@ -4,6 +4,7 @@ from pathlib import Path
 
 ENTRY = """Sunday night I laid out my clothes so Monday would be easy. Monday woke up first and laid out my excuses instead."""
 
+# Keep the submitted text within the gate's size and single-line limits.
 assert 1 <= len(ENTRY) <= 200
 assert "\n" not in ENTRY and "\r" not in ENTRY
 
